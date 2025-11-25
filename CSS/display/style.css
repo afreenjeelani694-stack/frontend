@@ -1,0 +1,15 @@
+nav{
+    border: 1px solid black;
+
+}
+li{
+    font-size: 30px;
+    border: 5px dashed yellow;
+    background-color: blueviolet;
+    color: white;
+}
+li:hover{
+    background-color: crimson;
+    font-size: 50px; 
+    transition-duration: 0.6s;
+}
